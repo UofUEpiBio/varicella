@@ -1,0 +1,54 @@
+^.*\.Rproj$
+^\.Rproj\.user$
+^LICENSE\.md$
+^CODE_OF_CONDUCT\.md$
+^DEVELOPMENT\.md$
+^README\.qmd$
+\.github
+AGENTS\.md
+Makefile
+paper/
+
+# To exclude (for the moment)
+epiworld_presentation\.qmd
+plot_function\.R
+images
+test_files
+test\.html
+test\.pdf
+.*\.DS_Store
+world-epi
+playground/
+
+src/Makefile
+^_pkgdown\.yml$
+^docs$
+^pkgdown$
+^\.github$
+README\.html
+
+# Add the .vscode
+\.vscode
+
+# Adding gitattributes
+\.gitattributes
+\.pre-commit-config\.yaml
+
+paper\..+
+docker
+\.devcontainer
+
+# Temporary build artifacts
+^Rplots\.pdf$
+^.*-conftest\.gcno$
+^_codeql_detected_source_root$
+
+# Ignore revdev folder
+revdep/
+
+# R packages
+.*\.tar\.gz$
+.*\.Rcheck/$
+
+data-raw
+paper

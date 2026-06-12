@@ -2,7 +2,7 @@ year <- 2025
 note <- sprintf("R package version %s", meta$Version)
 
 bibentry(bibtype = "Manual",
-         title = "{{measles: Measles Epidemiological Models}}",
+         title = "{{varicella: Varicella Epidemiological Models}}",
          author = c(
           person("George", "Vega Yon", comment = c(ORCID = "0000-0002-3171-0844"))
           ),
